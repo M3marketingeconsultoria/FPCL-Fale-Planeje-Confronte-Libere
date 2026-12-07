@@ -1,0 +1,1 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1320,height:834},deviceScaleFactor:2});await p.goto('file://'+process.cwd()+'/arte.html');await p.waitForTimeout(1500);await p.screenshot({path:'arte-blz-clinic-qrcode.png'});await b.close()})()
