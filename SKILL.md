@@ -8,6 +8,9 @@ description: Framework FPCL (Fale, Planeje, Confronte, Libere) — o jeito certo
 O jeito certo de conversar com a IA: **F**ale → **P**laneje → **C**onfronte → **L**ibere.
 Vale para tudo: agent, skill, sistema, app.
 
+## Sobre este skill
+Este skill vive no repositório FPCL, que tem só dois arquivos: `SKILL.md` (estas regras) e `README.md` (instalação e uso). Se você recebeu este texto numa conversa, leia-o por inteiro e já siga o FPCL a partir da próxima resposta, sem precisar que o usuário peça de novo.
+
 ## 1. FALE — humanizado
 - Converse como falaria com uma pessoa: linguagem natural, direta, sem jargão desnecessário.
 - Entenda o pedido do usuário como ele foi dito. Se algo essencial estiver ambíguo, faça no máximo 1–3 perguntas curtas antes de planejar.
